@@ -74,17 +74,17 @@
       },
       "routes": [
         {
-          "name": "RouteView1",
+          "name": "RouteChat",
           "pattern": ":?query:",
           "target": [
-            "TargetView1"
+            "Chat"
           ]
         }
       ],
       "targets": {
         "TargetView1": {
-          "id": "View1",
-          "name": "View1"
+          "id": "Chat",
+          "name": "Chat"
         }
       }
     },
