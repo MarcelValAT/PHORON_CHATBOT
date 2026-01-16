@@ -10,6 +10,9 @@ server:
       afterMiddleware: compression
       configuration:
         ignoreCertErrors: false # If set to true, certificate errors will be ignored. E.g. self-signed certificates will be accepted
+        backend:
+          - path: /aicore
+            destination: AI_CORE_OAUTH2_CONN
         ui5:
           path:
             - /resources

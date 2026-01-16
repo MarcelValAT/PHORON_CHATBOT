@@ -2,5 +2,11 @@
     xmlns:mvc="sap.ui.core.mvc"
     xmlns="sap.m">
     <Page id="page" title="{i18n>title}">
+        <Button
+            text="AI Core Verbindung testen"
+            icon="sap-icon://connected"
+            type="Emphasized"
+            press=".onTestAiCoreConnection" />
+
     </Page>
 </mvc:View>
