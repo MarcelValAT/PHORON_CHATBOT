@@ -1,4 +1,4 @@
-<mvc:View controllerName="aichatbot.controller.View1"
+<mvc:View controllerName="aichatbot.controller.Chat"
     xmlns:mvc="sap.ui.core.mvc"
     xmlns="sap.m">
     <Page id="page" title="{i18n>title}">

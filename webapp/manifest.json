@@ -82,7 +82,7 @@
         }
       ],
       "targets": {
-        "TargetView1": {
+        "Chat": {
           "id": "Chat",
           "name": "Chat"
         }
