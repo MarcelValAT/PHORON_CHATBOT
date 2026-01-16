@@ -3,7 +3,7 @@ sap.ui.define([
 ], (Controller) => {
     "use strict";
 
-    return Controller.extend("aichatbot.controller.View1", {
+    return Controller.extend("aichatbot.controller.Chat", {
         onInit() {
         }
     });
